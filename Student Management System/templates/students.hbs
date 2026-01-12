@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students - Student Management System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <img src="collagelogo.png" alt="College Logo" id="logo">
+        <nav>
+            <ul>
+            <li><a href="/home">Home</a> </li>
+                <li><a href="/about">About Us</a></li>
+                <li><a href="/students">Students</a></li>
+                <li><a href="/faculty">Faculty</a></li>
+                <li><a href="/student-team">Student Team</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="student-module">
+    <h2>Student Details</h2>
+
+    <!-- Section for Add Student -->
+    <div class="student-section1">
+        <h3>Add Student</h3>
+
+        <!-- Add Student Form -->
+        <form id="add-student-form" action="/addstudent" method="POST">
+            <!-- Input for Roll No -->
+            <input type="text" id="roll-no" placeholder="Roll No" name="roll_no" required>
+
+            <!-- Input for Name -->
+            <input type="text" id="name" placeholder="Name" name="name" required>
+
+            <!-- Input for Address -->
+            <input type="text" id="address" placeholder="Address" name="address" required>
+
+            <!-- Input for Contact Number -->
+            <input type="text" id="contact" placeholder="Contact No" name="contact_no" required>
+
+            <!-- Input for Email -->
+            <input type="email" id="email" placeholder="Email" name="email" required>
+
+            <!-- Save Button -->
+            <button type="submit">Save</button> 
+        </form>
+    </div>
+
+    <!-- Success or Error Message Section -->
+    {{#if addmessage}}
+        <p>{{addmessage}}</p>
+    {{/if}}
+
+
+        <!-- Delete Student Section -->
+       <div class="student-section2">
+
+<div class="student-section2">
+    <h3>Delete Student</h3>
+    
+    <!-- Search Form -->
+    <form id="search-student-form" action="/searchstudent" method="POST">
+        <!-- Roll No Input for Search -->
+        <input type="text" id="delete-roll-no" placeholder="Roll No" name="roll_no" required>
+        <!-- Search Button -->
+        <button type="submit">Search</button>
+    </form>
+
+
+    <!-- Delete Form -->
+    <form id="delete-student-form" action="/deletestudent" method="POST">
+        <!-- Roll No Input for Delete -->
+        <input type="text" id="delete-roll-no" placeholder="Roll No" name="roll_no" required>
+        <!-- Delete Button -->
+        <button type="submit">Delete</button>
+    </form>
+</div>
+
+<!-- Display Student Details After Search -->
+{{#if student}}
+    <div class="student-details">
+        <h4>Student Details</h4>
+        <p><strong>Roll No:</strong> {{student.roll_no}}</p>
+        <p><strong>Name:</strong> {{student.name}}</p>
+        <p><strong>Address:</strong> {{student.address}}</p>
+        <p><strong>Contact No:</strong> {{student.contact_no}}</p>
+        <p><strong>Email:</strong> {{student.email}}</p>
+    </div>
+{{/if}}
+
+<!-- Search Message -->
+{{#if searchmessage}}
+    <p>{{searchmessage}}</p>
+{{/if}}
+
+<!-- Delete Message -->
+{{#if deletemessage}}
+    <p>{{deletemessage}}</p>
+{{/if}}
+
+
+<!-- Search and Modify Section -->
+<div class="student-section3">
+    <h3>Modify Student</h3>
+
+    <!-- Search Form to Get Existing Data -->
+    <form id="search-student-for-modify-form" action="/searchstudentformodify" method="POST">
+        <input type="text" id="modify-roll-no" name="roll_no" placeholder="Enter Roll No to Modify" required>
+        <button type="submit">Search</button>
+    </form>
+
+    <!-- Modify Student Form (Will be populated after search) -->
+    {{#if studentToModify}}
+        <form id="modify-student-form" action="/modifystudent" method="POST">
+            <input type="hidden" name="roll_no" value="{{studentToModify.roll_no}}" required>
+            <input type="text" name="name" value="{{studentToModify.name}}" placeholder="Name" required>
+            <input type="text" name="address" value="{{studentToModify.address}}" placeholder="Address" required>
+            <input type="text" name="contact_no" value="{{studentToModify.contact_no}}" placeholder="Contact No" required>
+            <input type="email" name="email" value="{{studentToModify.email}}" placeholder="Email" required>
+            <button type="submit">Update</button>
+        </form>
+    {{/if}}
+
+    <!-- Modify Status Message -->
+    {{#if modifymessage}}
+        <p>{{modifymessage}}</p>
+    {{/if}}
+</div>
+
+
+    </section>
+
+    <footer>
+        <p> 2024 NDMVP's KBTCOE Nashik.. All rights reserved.</p>
+    </footer>
+
+    <script src="students.js"></script>
+</body>
+</html>

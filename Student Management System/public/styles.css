@@ -1,0 +1,447 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    text-align: center;
+    background-color: #f6f5f5;
+    padding: 20px;
+}
+
+#logo {
+    width: 1240px; 
+
+}
+
+/* Navigation Bar Styles */
+nav {
+    background-color: #2f2e2e;
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul > li {
+    display: inline-block;
+    position: relative;
+}
+
+nav ul > li > a {
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+
+nav ul > li:hover > a {
+    background-color: #555;
+}
+
+nav ul ul {
+    display: none;
+    position: absolute;
+    background-color: #444;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+nav ul > li:hover ul {
+    display: block;
+}
+
+nav ul ul li {
+    display: block;
+}
+
+nav ul ul li a {
+    padding: 5px 15px;
+    display: block;
+    color: white;
+}
+
+nav ul ul li a:hover {
+    background-color: #666;
+}
+
+/* Section Styles */
+section {
+    padding: 20px;
+    margin: 10px auto;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+}
+
+/* Form Styles */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    margin-bottom: 5px;
+}
+
+form input, form select {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    padding: 10px;
+    background-color: #121212;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #4a584a;
+}
+
+/* Login Page Styles */
+.login-container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background: rgb(188, 214, 234);
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.login-container h2 {
+    margin-bottom: 20px;
+}
+
+/* Responsive Styles */
+@media (max-width: 600px) {
+    nav ul {
+        display: flex;
+        flex-direction: column;
+    }
+
+    nav ul > li {
+        display: block;
+        text-align: center;
+    }
+}
+/* Existing styles... */
+
+/* Carousel Styles */
+.carousel {
+    position: relative;
+    max-width: 600px;
+    margin: 20px auto;
+    overflow: hidden;
+}
+
+.carousel-images {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.carousel-images img {
+    max-width: 1200px;
+    height: 400px;
+    display: block;
+}
+
+
+
+.prev {
+    left: 10px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(255, 255, 255, 0.8);
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.next {
+    right: 10px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(255, 255, 255, 0.8);
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+
+
+/* Footer Styles */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    margin-top: 20px;
+}
+#p1{
+    text-align: center;
+    font-family:'Times New Roman';
+}
+/* Faculty Section Styles */
+section#faculty {
+    padding: 20px;
+}
+
+.faculty-container {
+    margin: 20px 0;
+    padding: 15px;
+    background-color: #f0e1ef;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.faculty-details {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #fff;
+    margin-bottom: 15px;
+}
+
+.hod {
+    background-color: #e0f7fa; /* Light blue background for HOD */
+}
+
+.faculty-details h4 {
+    margin: 0;
+    font-size: 1.3em;
+    color: #333;
+}
+
+.faculty-details p {
+    margin: 5px 0;
+    color: #555;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .faculty-container {
+        padding: 10px;
+    }
+
+    .faculty-details h4 {
+        font-size: 1.1em;
+    }
+}
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+/* Centered Student Module Styles */
+#student-module {
+    margin: 20px auto; /* Center horizontally */
+    width: 500px; /* Set a max width for the module */
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Year Selection */
+.year-selection {
+    margin-bottom: 20px;
+}
+
+.year-selection label {
+    margin-right: 10px;
+}
+
+/* Student Section Styles */
+.student-section {
+    margin-top: 20px;
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    width: 200px;
+}
+
+.student-section h3 {
+    margin: 0 0 10px 0;
+}
+
+/* Form Styles */
+.student-section form {
+    display: flex;
+    flex-direction: column;
+}
+
+.student-section input,
+.student-section select {
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Button Styles */
+.student-section button {
+    padding: 10px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.student-section button:hover {
+    background-color: #0056b3;
+}
+
+/* Aligning Buttons at the Right Place */
+.student-section .button-container {
+    display: flex;
+    justify-content: flex-end; /* Align buttons to the right */
+}
+
+.student-section .button-container button {
+    margin-left: 10px;
+    width: 100px; /* Space between buttons */
+}
+
+/* Modify Student Info */
+#modify-student-info {
+    margin-top: 10px;
+}
+
+#modify-student-info input {
+    margin-bottom: 10px;
+}
+
+/* Responsive Styles */
+@media (max-width: 600px) {
+    #student-module {
+        padding: 15px; /* Adjust padding for smaller screens */
+    }
+
+    .student-section h3 {
+        font-size: 1.2em; /* Smaller font size for headers */
+    }
+}
+
+/* Student Team Section */
+#student-team {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+#student-team h2 {
+    text-align: center;
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+#student-team p {
+    text-align: center;
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 auto;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th, td {
+    padding: 12px 20px;
+    font-size: 16px;
+    color: #333;
+}
+
+th {
+    background-color: #4CAF50;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Responsive Table */
+@media (max-width: 768px) {
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+
+    thead tr {
+        position: absolute;
+        top: -9999px;
+        left: -9999px;
+    }
+
+    tr {
+        margin: 0 0 1rem 0;
+    }
+
+    td {
+        border: none;
+        border-bottom: 1px solid #eee;
+        position: relative;
+        padding-left: 50%;
+        text-align: left;
+    }
+
+    td:before {
+        position: absolute;
+        top: 12px;
+        left: 10px;
+        width: 45%;
+        padding-right: 10px;
+        white-space: nowrap;
+        content: attr(data-label);
+        font-weight: bold;
+    }
+}
+
+
+
+
+
